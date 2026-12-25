@@ -11,8 +11,11 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 ## Progress
 
 ### Arrays (`array/`)
-1. [Prefix Sum & Range Sum Query](array/01_prefix_sum.py)
-2. [Subarray Sum Equals K](array/02_subarray_sum_equals_k.py)
-3. [Product of Array Except Self](array/03_product_of_array_except_self.py)
-4. [Two Sum](array/04_two_sum.py)
-5. [Difference Array (Range Updates)](array/05_difference_array.py)
+1. [Prefix Sum & Range Sum Query (LC 303)](array/01_prefix_sum.py)
+2. [Subarray Sum Equals K (LC 560)](array/02_subarray_sum_equals_k.py)
+3. [Product of Array Except Self (LC 238)](array/03_product_of_array_except_self.py)
+4. [Two Sum (LC 1)](array/04_two_sum.py)
+5. [Difference Array / Range Addition (LC 370)](array/05_difference_array.py)
+6. [Kadane's Algorithm - Maximum Subarray (LC 53)](array/06_kadane_maximum_subarray.py)
+7. [Sort Colors - Dutch National Flag (LC 75)](array/07_sort_colors_dutch_flag.py)
+8. [Rotate Array (LC 189)](array/08_rotate_array.py)

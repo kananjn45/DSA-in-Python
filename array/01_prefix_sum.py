@@ -1,5 +1,5 @@
 """
-Problem: Prefix Sum & Range Sum Query (1D)
+Problem: Prefix Sum & Range Sum Query (1D) 
 Approach: Precompute a 1-indexed prefix sum array so any range sum [l, r]
           can be answered in O(1) time using pre[r + 1] - pre[l].
 
