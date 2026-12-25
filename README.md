@@ -19,3 +19,6 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 6. [Kadane's Algorithm - Maximum Subarray (LC 53)](array/06_kadane_maximum_subarray.py)
 7. [Sort Colors - Dutch National Flag (LC 75)](array/07_sort_colors_dutch_flag.py)
 8. [Rotate Array (LC 189)](array/08_rotate_array.py)
+9. [First Missing Positive - Cyclic Sort (LC 41)](array/09_first_missing_positive.py)
+10. [Majority Element - Boyer-Moore Voting (LC 169)](array/10_majority_element.py)
+11. [Merge Intervals (LC 56)](array/11_merge_intervals.py)
