@@ -22,3 +22,6 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 9. [First Missing Positive - Cyclic Sort (LC 41)](array/09_first_missing_positive.py)
 10. [Majority Element - Boyer-Moore Voting (LC 169)](array/10_majority_element.py)
 11. [Merge Intervals (LC 56)](array/11_merge_intervals.py)
+12. [Rotate Image (LC 48)](array/12_rotate_image.py)
+13. [Spiral Matrix (LC 54)](array/13_spiral_matrix.py)
+14. [Best Time to Buy and Sell Stock (LC 121)](array/14_best_time_to_buy_and_sell_stock.py)
