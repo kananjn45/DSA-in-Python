@@ -26,3 +26,6 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 13. [Spiral Matrix (LC 54)](array/13_spiral_matrix.py)
 14. [Best Time to Buy and Sell Stock (LC 121)](array/14_best_time_to_buy_and_sell_stock.py)
 15. [Find All Numbers Disappeared in an Array (LC 448)](array/15_find_disappeared_numbers.py)
+16. [Find All Duplicates in an Array (LC 442)](array/16_find_all_duplicates.py)
+17. [Corporate Flight Bookings (LC 1109)](array/17_corporate_flight_bookings.py)
+18. [Set Matrix Zeroes (LC 73)](array/18_set_matrix_zeroes.py)
