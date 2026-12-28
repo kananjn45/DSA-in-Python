@@ -32,3 +32,7 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 
 ### Linked Lists (`linked-list/`)
 1. [Reverse Linked List (LC 206)](linked-list/01_reverse_linked_list.py)
+2. [Reverse Linked List II (LC 92)](linked-list/02_reverse_linked_list_ii.py)
+3. [Middle of the Linked List (LC 876)](linked-list/03_middle_of_linked_list.py)
+4. [Linked List Cycle (LC 141)](linked-list/04_linked_list_cycle.py)
+5. [Linked List Cycle II (LC 142)](linked-list/05_linked_list_cycle_ii.py)
