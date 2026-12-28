@@ -7,6 +7,10 @@ Approach: Two pointers (`slow` and `fast`) starting at a `dummy` node before
 Time Complexity: O(L) where L is the length of the linked list (single pass)
 Space Complexity: O(1)
 """
+class ListNode(object):
+     def __init__(self, val=0, next=None):
+         self.val = val
+         self.next = next
 
 # LC 19 - Remove the nth from end
 

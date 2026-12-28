@@ -8,6 +8,10 @@ Approach: Use a `dummy` node before `head` to handle `left == 1` cleanly.
 Time Complexity: O(n)
 Space Complexity: O(1) in-place
 """
+class ListNode(object):
+     def __init__(self, val=0, next=None):
+         self.val = val
+         self.next = next
 
 #reverse a sublist
 

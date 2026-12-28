@@ -7,11 +7,15 @@ Approach: Use a dummy head node and a `tail` pointer. Repeatedly attach the
 Time Complexity: O(m + n)
 Space Complexity: O(1)
 """
+class ListNode(object):
+     def __init__(self, val=0, next=None):
+         self.val = val
+         self.next = next
 
 #LC 21 - Merge 2 sorted list
 
 def merge_sorted_list(a,b):
-    dummmy= tail = ListNode()
+    dummy = tail = ListNode()
     # Compare heads of both lists and append the smaller node
     while a and b:
         if a.val <=b.val:
