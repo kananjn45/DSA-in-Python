@@ -36,3 +36,5 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 3. [Middle of the Linked List (LC 876)](linked-list/03_middle_of_linked_list.py)
 4. [Linked List Cycle (LC 141)](linked-list/04_linked_list_cycle.py)
 5. [Linked List Cycle II (LC 142)](linked-list/05_linked_list_cycle_ii.py)
+6. [Merge Two Sorted Lists (LC 21)](linked-list/06_merge_two_sorted_lists.py)
+7. [Remove Nth Node From End of List (LC 19)](linked-list/07_remove_nth_from_end.py)
