@@ -29,6 +29,7 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 16. [Find All Duplicates in an Array (LC 442)](array/16_find_all_duplicates.py)
 17. [Corporate Flight Bookings (LC 1109)](array/17_corporate_flight_bookings.py)
 18. [Set Matrix Zeroes (LC 73)](array/18_set_matrix_zeroes.py)
+19. [Plus One (LC 66)](array/19_plus_one.py)
 
 ### Linked Lists (`linked-list/`)
 1. [Reverse Linked List (LC 206)](linked-list/01_reverse_linked_list.py)
@@ -43,3 +44,4 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 10. [Intersection of Two Linked Lists (LC 160)](linked-list/10_intersection_of_two_linked_lists.py)
 11. [Copy List with Random Pointer (LC 138)](linked-list/11_copy_list_with_random_pointer.py)
 12. [Remove Duplicates from Sorted List (LC 83)](linked-list/12_remove_duplicates_from_sorted_list.py)
+13. [Odd Even Linked List (LC 328)](linked-list/13_odd_even_linked_list.py)
