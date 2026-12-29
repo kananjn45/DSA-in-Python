@@ -40,3 +40,4 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 7. [Remove Nth Node From End of List (LC 19)](linked-list/07_remove_nth_from_end.py)
 8. [Palindrome Linked List (LC 234)](linked-list/08_palindrome_linked_list.py)
 9. [Reorder List (LC 143)](linked-list/09_reorder_list.py)
+10. [Intersection of Two Linked Lists (LC 160)](linked-list/10_intersection_of_two_linked_lists.py)
