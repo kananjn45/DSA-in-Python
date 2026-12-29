@@ -41,3 +41,4 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 8. [Palindrome Linked List (LC 234)](linked-list/08_palindrome_linked_list.py)
 9. [Reorder List (LC 143)](linked-list/09_reorder_list.py)
 10. [Intersection of Two Linked Lists (LC 160)](linked-list/10_intersection_of_two_linked_lists.py)
+11. [Copy List with Random Pointer (LC 138)](linked-list/11_copy_list_with_random_pointer.py)
