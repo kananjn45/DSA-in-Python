@@ -31,6 +31,7 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 18. [Set Matrix Zeroes (LC 73)](array/18_set_matrix_zeroes.py)
 19. [Plus One (LC 66)](array/19_plus_one.py)
 20. [Maximum Product Subarray (LC 152)](array/20_maximum_product_subarray.py)
+21. [Find the Duplicate Number (LC 287)](array/21_find_the_duplicate_number.py)
 
 ### Linked Lists (`linked-list/`)
 1. [Reverse Linked List (LC 206)](linked-list/01_reverse_linked_list.py)
