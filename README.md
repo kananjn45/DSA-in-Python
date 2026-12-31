@@ -48,3 +48,7 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 12. [Remove Duplicates from Sorted List (LC 83)](linked-list/12_remove_duplicates_from_sorted_list.py)
 13. [Odd Even Linked List (LC 328)](linked-list/13_odd_even_linked_list.py)
 14. [Swap Nodes in Pairs (LC 24)](linked-list/14_swap_nodes_in_pairs.py)
+
+### Two Pointers (`two-pointers/`)
+1. [Two Sum II - Input Array Is Sorted (LC 167)](two-pointers/01_two_sum_ii.py)
+2. [Container With Most Water (LC 11)](two-pointers/02_container_with_most_water.py)
