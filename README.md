@@ -52,3 +52,5 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 ### Two Pointers (`two-pointers/`)
 1. [Two Sum II - Input Array Is Sorted (LC 167)](two-pointers/01_two_sum_ii.py)
 2. [Container With Most Water (LC 11)](two-pointers/02_container_with_most_water.py)
+3. [3Sum (LC 15)](two-pointers/03_three_sum.py)
+4. [Trapping Rain Water (LC 42)](two-pointers/04_trapping_rain_water.py)
