@@ -7,6 +7,8 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 | Folder | Topic |
 | :--- | :--- |
 | `array/` | Arrays, Prefix Sum, Difference Array |
+| `linked-list/` | Singly Linked Lists, Fast & Slow Pointers, In-Place Reversals |
+| `two-pointers/` | Two Pointers Technique |
 
 ## Progress
 
