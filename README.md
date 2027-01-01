@@ -56,3 +56,4 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 2. [Container With Most Water (LC 11)](two-pointers/02_container_with_most_water.py)
 3. [3Sum (LC 15)](two-pointers/03_three_sum.py)
 4. [Trapping Rain Water (LC 42)](two-pointers/04_trapping_rain_water.py)
+5. [Move Zeroes (LC 283)](two-pointers/05_move_zeroes.py)
