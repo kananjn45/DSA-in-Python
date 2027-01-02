@@ -57,3 +57,5 @@ A structured collection of Data Structures and Algorithms (DSA) solutions in Pyt
 3. [3Sum (LC 15)](two-pointers/03_three_sum.py)
 4. [Trapping Rain Water (LC 42)](two-pointers/04_trapping_rain_water.py)
 5. [Move Zeroes (LC 283)](two-pointers/05_move_zeroes.py)
+6. [Valid Palindrome (LC 125)](two-pointers/06_valid_palindrome.py)
+7. [Merge Sorted Array (LC 88)](two-pointers/07_merge_sorted_array.py)
